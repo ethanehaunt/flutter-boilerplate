@@ -1,0 +1,252 @@
+.gitignore
+  h_23a20ba2ced9aa 1-45
+.metadata
+  h_23a20ba2ced9aa 1-45
+README.md
+  h_23a20ba2ced9aa 1-103
+analysis_options.yaml
+  h_23a20ba2ced9aa 1-28
+android/.gitignore
+  h_23a20ba2ced9aa 1-14
+android/app/build.gradle.kts
+  h_23a20ba2ced9aa 1-44
+android/app/src/debug/AndroidManifest.xml
+  h_23a20ba2ced9aa 1-7
+android/app/src/main/AndroidManifest.xml
+  h_23a20ba2ced9aa 1-45
+android/app/src/main/kotlin/com/example/scrudu/MainActivity.kt
+  h_23a20ba2ced9aa 1-5
+android/app/src/main/res/drawable-v21/launch_background.xml
+  h_23a20ba2ced9aa 1-12
+android/app/src/main/res/drawable/launch_background.xml
+  h_23a20ba2ced9aa 1-12
+android/app/src/main/res/values-night/styles.xml
+  h_23a20ba2ced9aa 1-18
+android/app/src/main/res/values/styles.xml
+  h_23a20ba2ced9aa 1-18
+android/app/src/profile/AndroidManifest.xml
+  h_23a20ba2ced9aa 1-7
+android/build.gradle.kts
+  h_23a20ba2ced9aa 1-24
+android/gradle.properties
+  h_23a20ba2ced9aa 1-2
+android/gradle/wrapper/gradle-wrapper.properties
+  h_23a20ba2ced9aa 1-5
+android/settings.gradle.kts
+  h_23a20ba2ced9aa 1-26
+docs/BOILERPLATE_SETUP.md
+  h_23a20ba2ced9aa 1-221
+docs/NEW_PROJECT_GUIDE.md
+  h_23a20ba2ced9aa 1-297
+docs/THEME_SYSTEM_GUIDE.md
+  h_23a20ba2ced9aa 1-360
+ios/.gitignore
+  h_23a20ba2ced9aa 1-34
+ios/Flutter/AppFrameworkInfo.plist
+  h_23a20ba2ced9aa 1-24
+ios/Flutter/Debug.xcconfig
+  h_23a20ba2ced9aa 1
+ios/Flutter/Release.xcconfig
+  h_23a20ba2ced9aa 1
+ios/Runner.xcodeproj/project.pbxproj
+  h_23a20ba2ced9aa 1-620
+ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+  h_23a20ba2ced9aa 1-7
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_23a20ba2ced9aa 1-8
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  h_23a20ba2ced9aa 1-8
+ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+  h_23a20ba2ced9aa 1-101
+ios/Runner.xcworkspace/contents.xcworkspacedata
+  h_23a20ba2ced9aa 1-7
+ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_23a20ba2ced9aa 1-8
+ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  h_23a20ba2ced9aa 1-8
+ios/Runner/AppDelegate.swift
+  h_23a20ba2ced9aa 1-16
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_23a20ba2ced9aa 1-122
+ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+  h_23a20ba2ced9aa 1-23
+ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+  h_23a20ba2ced9aa 1-5
+ios/Runner/Base.lproj/LaunchScreen.storyboard
+  h_23a20ba2ced9aa 1-37
+ios/Runner/Base.lproj/Main.storyboard
+  h_23a20ba2ced9aa 1-26
+ios/Runner/Info.plist
+  h_23a20ba2ced9aa 1-70
+ios/Runner/Runner-Bridging-Header.h
+  h_23a20ba2ced9aa 1
+ios/Runner/SceneDelegate.swift
+  h_23a20ba2ced9aa 1-6
+ios/RunnerTests/RunnerTests.swift
+  h_23a20ba2ced9aa 1-12
+lib/app/localization/localization_provider.dart
+  h_23a20ba2ced9aa 1-6
+lib/app/router/app_router.dart
+  h_23a20ba2ced9aa 1-7
+lib/core/extensions/context_extensions.dart
+  h_23a20ba2ced9aa 1-25
+lib/core/extensions/string_extensions.dart
+  h_23a20ba2ced9aa 1-47
+lib/core/providers/app_providers.dart
+  h_23a20ba2ced9aa 1-6
+lib/core/theme/app_theme.dart
+  h_23a20ba2ced9aa 1-339
+lib/core/theme/colors.dart
+  h_23a20ba2ced9aa 1-100
+lib/core/theme/durations.dart
+  h_23a20ba2ced9aa 1-29
+lib/core/theme/radius.dart
+  h_23a20ba2ced9aa 1-33
+lib/core/theme/shadows.dart
+  h_23a20ba2ced9aa 1-92
+lib/core/theme/spacing.dart
+  h_23a20ba2ced9aa 1-52
+lib/core/theme/text_styles.dart
+  h_23a20ba2ced9aa 1-118
+lib/core/theme/theme.dart
+  h_23a20ba2ced9aa 1-11
+lib/core/utils/dummy_data.dart
+  h_23a20ba2ced9aa 1-3
+lib/l10n/app_en.arb
+  h_23a20ba2ced9aa 1-161
+lib/l10n/app_localizations.dart
+  h_23a20ba2ced9aa 1-1074
+lib/l10n/app_localizations_en.dart
+  h_23a20ba2ced9aa 1-488
+lib/main.dart
+  h_23a20ba2ced9aa 1-42
+lib/shared/widgets/app_app_bar.dart
+  h_23a20ba2ced9aa 1-52
+lib/shared/widgets/app_button.dart
+  h_23a20ba2ced9aa 1-127
+lib/shared/widgets/app_card.dart
+  h_23a20ba2ced9aa 1-49
+lib/shared/widgets/empty_state_widget.dart
+  h_23a20ba2ced9aa 1-62
+lib/shared/widgets/error_widget.dart
+  h_23a20ba2ced9aa 1-54
+lib/shared/widgets/loading_widget.dart
+  h_23a20ba2ced9aa 1-34
+linux/.gitignore
+  h_23a20ba2ced9aa 1
+linux/CMakeLists.txt
+  h_23a20ba2ced9aa 1-128
+linux/flutter/CMakeLists.txt
+  h_23a20ba2ced9aa 1-88
+linux/flutter/generated_plugin_registrant.cc
+  h_23a20ba2ced9aa 1-11
+linux/flutter/generated_plugin_registrant.h
+  h_23a20ba2ced9aa 1-15
+linux/flutter/generated_plugins.cmake
+  h_23a20ba2ced9aa 1-23
+linux/runner/CMakeLists.txt
+  h_23a20ba2ced9aa 1-26
+linux/runner/main.cc
+  h_23a20ba2ced9aa 1-6
+linux/runner/my_application.cc
+  h_23a20ba2ced9aa 1-148
+linux/runner/my_application.h
+  h_23a20ba2ced9aa 1-21
+macos/.gitignore
+  h_23a20ba2ced9aa 1-7
+macos/Flutter/Flutter-Debug.xcconfig
+  h_23a20ba2ced9aa 1
+macos/Flutter/Flutter-Release.xcconfig
+  h_23a20ba2ced9aa 1
+macos/Flutter/GeneratedPluginRegistrant.swift
+  h_23a20ba2ced9aa 1-10
+macos/Runner.xcodeproj/project.pbxproj
+  h_23a20ba2ced9aa 1-705
+macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_23a20ba2ced9aa 1-8
+macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+  h_23a20ba2ced9aa 1-99
+macos/Runner.xcworkspace/contents.xcworkspacedata
+  h_23a20ba2ced9aa 1-7
+macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_23a20ba2ced9aa 1-8
+macos/Runner/AppDelegate.swift
+  h_23a20ba2ced9aa 1-13
+macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_23a20ba2ced9aa 1-68
+macos/Runner/Base.lproj/MainMenu.xib
+  h_23a20ba2ced9aa 1-343
+macos/Runner/Configs/AppInfo.xcconfig
+  h_23a20ba2ced9aa 1-14
+macos/Runner/Configs/Debug.xcconfig
+  h_23a20ba2ced9aa 1-2
+macos/Runner/Configs/Release.xcconfig
+  h_23a20ba2ced9aa 1-2
+macos/Runner/Configs/Warnings.xcconfig
+  h_23a20ba2ced9aa 1-13
+macos/Runner/DebugProfile.entitlements
+  h_23a20ba2ced9aa 1-12
+macos/Runner/Info.plist
+  h_23a20ba2ced9aa 1-32
+macos/Runner/MainFlutterWindow.swift
+  h_23a20ba2ced9aa 1-15
+macos/Runner/Release.entitlements
+  h_23a20ba2ced9aa 1-8
+macos/RunnerTests/RunnerTests.swift
+  h_23a20ba2ced9aa 1-12
+pubspec.lock
+  h_23a20ba2ced9aa 1-279
+pubspec.yaml
+  h_23a20ba2ced9aa 1-91
+test/widget_test.dart
+  h_23a20ba2ced9aa 1-30
+web/index.html
+  h_23a20ba2ced9aa 1-46
+web/manifest.json
+  h_23a20ba2ced9aa 1-35
+windows/.gitignore
+  h_23a20ba2ced9aa 1-17
+windows/CMakeLists.txt
+  h_23a20ba2ced9aa 1-108
+windows/flutter/CMakeLists.txt
+  h_23a20ba2ced9aa 1-109
+windows/flutter/generated_plugin_registrant.cc
+  h_23a20ba2ced9aa 1-11
+windows/flutter/generated_plugin_registrant.h
+  h_23a20ba2ced9aa 1-15
+windows/flutter/generated_plugins.cmake
+  h_23a20ba2ced9aa 1-23
+windows/runner/CMakeLists.txt
+  h_23a20ba2ced9aa 1-40
+windows/runner/Runner.rc
+  h_23a20ba2ced9aa 1-121
+windows/runner/flutter_window.cpp
+  h_23a20ba2ced9aa 1-71
+windows/runner/flutter_window.h
+  h_23a20ba2ced9aa 1-33
+windows/runner/main.cpp
+  h_23a20ba2ced9aa 1-43
+windows/runner/resource.h
+  h_23a20ba2ced9aa 1-16
+windows/runner/runner.exe.manifest
+  h_23a20ba2ced9aa 1-14
+windows/runner/utils.cpp
+  h_23a20ba2ced9aa 1-65
+windows/runner/utils.h
+  h_23a20ba2ced9aa 1-19
+windows/runner/win32_window.cpp
+  h_23a20ba2ced9aa 1-288
+windows/runner/win32_window.h
+  h_23a20ba2ced9aa 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9272f99ea4a28d1c65454169b71aa54b2dc75433",
+  "prompts": {},
+  "humans": {
+    "h_23a20ba2ced9aa": {
+      "author": "somen.das <somen.das@gupshup.io>"
+    }
+  }
+}
